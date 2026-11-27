@@ -1,0 +1,34 @@
+{
+  "descripcion": "Frases cortas, contorno suave, la palabra activa cambia de color. Sobrio.",
+  "subtitulo": {
+    "fuente": "principal",
+    "tamano": 66,
+    "mayusculas": false,
+    "interlineado": 1.15,
+    "espaciadoLetras": 0,
+    "colorTexto": "$texto",
+    "contorno": { "ancho": 10, "color": "$contorno" },
+    "sombra": "0 6px 20px rgba(0,0,0,0.45)",
+    "palabrasPorPagina": 4,
+    "maxLineas": 2,
+    "pausaCorteMs": 450,
+    "aparicion": "pagina",
+    "entrada": { "tipo": "deslizar", "duracionMs": 260, "escalonadoMs": 45 },
+    "salida": { "tipo": "desvanecer", "duracionMs": 160 },
+    "resalte": { "tipo": "color", "color": "$resalte", "fondo": "$acento", "escala": 1.08, "transicionMs": 110 }
+  },
+  "gancho": {
+    "estilo": "caja",
+    "tamano": 58,
+    "tamano2": 38,
+    "duracionS": 4,
+    "color": "$textoGancho",
+    "fondo": "$fondoGancho",
+    "color2": "$texto2Gancho",
+    "fondo2": "$fondo2Gancho"
+  },
+  "extras": {
+    "barraProgreso": { "activo": true, "color": "$resalte", "alto": 6, "posicion": "arriba" },
+    "logo": true
+  }
+}

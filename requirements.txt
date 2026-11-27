@@ -1,0 +1,9 @@
+# Versiones probadas juntas. No subir av ni mediapipe: las versiones nuevas rompen faster-whisper / la detección de caras.
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==16.1.0
+mediapipe==0.10.14
+opencv-python==5.1.0.95
+numpy==2.5.4
+protobuf==4.25.9
+speechbrain==1.1.2

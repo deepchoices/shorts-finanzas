@@ -1,0 +1,14 @@
+{
+  "base": "limpio",
+  "descripcion": "1-2 palabras grandes en MAYÚSCULAS con escala en la activa. Muy dinámico.",
+  "subtitulo": {
+    "tamano": 92,
+    "mayusculas": true,
+    "palabrasPorPagina": 2,
+    "pausaCorteMs": 300,
+    "contorno": { "ancho": 14, "color": "$contorno" },
+    "entrada": { "tipo": "pop", "duracionMs": 240, "escalonadoMs": 70 },
+    "salida": { "tipo": "ninguna" },
+    "resalte": { "tipo": "escala", "color": "$resalte", "escala": 1.12 }
+  }
+}

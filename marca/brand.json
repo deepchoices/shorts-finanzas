@@ -1,0 +1,20 @@
+{
+  "nombre": "Finanzas",
+  "fuentes": {
+    "principal": { "familia": "Montserrat", "archivo": "fuentes/Montserrat-Bold.ttf", "peso": 800 },
+    "secundaria": { "familia": "Inter", "archivo": "fuentes/Inter-Bold.ttf", "peso": 700 }
+  },
+  "paleta": {
+    "texto": "#FFFFFF",
+    "contorno": "#111111",
+    "resalte": "#FFD23F",
+    "acento": "#16B47E",
+    "fondoGancho": "#16B47E",
+    "textoGancho": "#FFFFFF",
+    "texto2Gancho": "#111111",
+    "fondo2Gancho": "#FFFFFF"
+  },
+  "logo": { "archivo": null, "posicion": "arriba-izquierda", "ancho": 130, "opacidad": 0.9 },
+  "zonaSegura": { "arriba": 270, "abajo": 500, "izquierda": 80, "derecha": 170 },
+  "posiciones": { "gancho": 0.06, "subtitulos": 0.74 }
+}

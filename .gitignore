@@ -1,0 +1,14 @@
+# videos y todo lo generado (nunca se suben)
+*.mp4
+*.mov
+*.m4a
+*.wav
+trabajo/
+shorts/
+piloto/
+# entornos
+.venv
+remotion/node_modules/
+.remotion/
+remotion/.remotion/
+__pycache__/

@@ -1,0 +1,10 @@
+{
+  "base": "limpio",
+  "descripcion": "Las palabras aparecen al decirse y se rellenan de color de izquierda a derecha.",
+  "subtitulo": {
+    "palabrasPorPagina": 5,
+    "aparicion": "palabra",
+    "entrada": { "tipo": "desvanecer", "duracionMs": 180 },
+    "resalte": { "tipo": "karaoke", "color": "$resalte" }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "base": "limpio",
+  "descripcion": "MAYÚSCULAS, la palabra activa lleva una píldora de color detrás. Entrada pop suave.",
+  "subtitulo": {
+    "tamano": 62,
+    "mayusculas": true,
+    "palabrasPorPagina": 3,
+    "contorno": { "ancho": 0 },
+    "sombra": "0 4px 14px rgba(0,0,0,0.55)",
+    "entrada": { "tipo": "pop", "duracionMs": 300, "escalonadoMs": 50 },
+    "resalte": { "tipo": "pildora", "color": "$texto", "fondo": "$acento" }
+  }
+}
